@@ -39,7 +39,7 @@ impl NecipFG {
             location:  "Turkey 🇹🇷",
             languages: vec!["C", "C++", "Rust", "Java", "Python", "GDScript"],
             engine:    "Godot 4",
-            status:    "open to collabs & game jams/hackathons",
+            status:    "open to collabs & game jams",
         }
     }
 }
@@ -132,9 +132,15 @@ Planned for the future. Stay tuned.
 
 <div align="center">
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=NecipFG&show_icons=true&theme=dark&bg_color=0a0a0b&title_color=FF5F00&icon_color=FF8C42&text_color=A8CCD7&border_color=FF5F0033&hide_border=false&count_private=true" />
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NecipFG&theme=dark" />
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NecipFG&theme=dark" />
 
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NecipFG&layout=compact&theme=dark&bg_color=0a0a0b&title_color=FF5F00&text_color=A8CCD7&border_color=FF5F0033&hide_border=false&langs_count=6" />
+</div>
+
+<!-- Fallback streak stats via streak-stats.demolab.com (independent service, more reliable) -->
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=NecipFG&theme=dark&background=0a0a0b&ring=FF5F00&fire=FF8C42&currStreakLabel=A8CCD7&sideLabels=A8CCD7&dates=5A5A6A&border=FF5F0033)](https://git.io/streak-stats)
 
 </div>
 
