@@ -39,7 +39,7 @@ impl NecipFG {
             location:  "Turkey 🇹🇷",
             languages: vec!["C", "C++", "Rust", "Java", "Python", "GDScript"],
             engine:    "Godot 4",
-            status:    "open to collabs & game jams",
+            status:    "open to collabs & game jams/hackathons",
         }
     }
 }
@@ -83,16 +83,6 @@ I work across the stack but I'm most at home **close to the metal** — manual m
 <tr>
 <td width="50%" valign="top">
 
-### 🎮 [fonksiyon-ornegi](https://github.com/NecipFG/fonksiyon-ornegi)
-> **Type:** Code / Study project
-
-A focused repository exploring function concepts and structured programming patterns.
-
-![C](https://img.shields.io/badge/-C-FF5F00?style=flat-square&logo=c&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🏆 [thebig5hackathon](https://github.com/NecipFG/thebig5hackathon)
 > **Type:** Hackathon · TUA Astro
 
@@ -101,28 +91,36 @@ Team submission for **The Big 5** hackathon — TUA Astro contest entry built un
 ![HTML](https://img.shields.io/badge/-HTML-FF8C42?style=flat-square&logo=html5&logoColor=white)
 
 </td>
+<td width="50%" valign="top">
+
+### 🔒 ???
+> **Status:** `[ COMING SOON ]`
+
+Planned for the future. Stay tuned.
+
+![Status](https://img.shields.io/badge/status-soon-5A5A6A?style=flat-square)
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🦀 Next Rust Project
-> **Status:** `[ IN PROGRESS ]`
+### 🔒 ???
+> **Status:** `[ COMING SOON ]`
 
-Low-level Rust crate or game module — details coming soon. Watch this space.
+Planned for the future. Stay tuned.
 
-![Rust](https://img.shields.io/badge/-Rust-FF5F00?style=flat-square&logo=rust&logoColor=white)
-![Status](https://img.shields.io/badge/status-WIP-A8CCD7?style=flat-square)
+![Status](https://img.shields.io/badge/status-soon-5A5A6A?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎮 Next Godot Game
-> **Status:** `[ BUILDING ]`
+### 🔒 ???
+> **Status:** `[ COMING SOON ]`
 
-An indie game built with Godot 4, scripted in GDScript with C extension hooks for performance.
+Planned for the future. Stay tuned.
 
-![Godot](https://img.shields.io/badge/-Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white)
-![Status](https://img.shields.io/badge/status-building-6FB3C8?style=flat-square)
+![Status](https://img.shields.io/badge/status-soon-5A5A6A?style=flat-square)
 
 </td>
 </tr>
