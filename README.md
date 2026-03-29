@@ -45,7 +45,7 @@ impl NecipFG {
 }
 ```
 
-I work across the stack but I'm most at home **close to the metal** — manual memory, tight loops, zero-cost abstractions. I actively build games with **Godot 4**, write performance-critical modules in **C/C++ and Rust**, and use Java & Python when the job calls for it. Still levelling up. Always shipping.
+Don't have much to say tbh, i am familiar with C Family as i generally use such languages as my daily go-to, i'm especially engaged with Rust these days. Sometimes i use C++/SDL3 to build games, usually Godot, goated btw.
 
 ---
 
@@ -145,7 +145,7 @@ Planned for the future. Stay tuned.
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-NecipFG-FF5F00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NecipFG)
-[![Email](https://img.shields.io/badge/Email-reach_me-A8CCD7?style=for-the-badge&logo=gmail&logoColor=black)](mailto:your@email.com)
+[![Email](https://img.shields.io/badge/Email-reach_me-A8CCD7?style=for-the-badge&logo=gmail&logoColor=black)](mailto:gungornecipfazil@gmail.com)
 
 </div>
 
