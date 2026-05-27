@@ -13,14 +13,6 @@
 
 ---
 
-<div align="center">
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=3000&pause=1000&color=FF5F00&center=true&vCenter=true&width=500&lines=Software+Engineer.+Systems+Developer.;{C+%2F+C%2B%2B+%2F+Rust+%2F+Godot+4};Building+efficient+and+scalable+software.)
-
-</div>
-
----
-
 ## `> whoami`
 
 ```rust
