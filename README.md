@@ -15,7 +15,7 @@
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=3000&pause=1000&color=FF5F00&center=true&vCenter=true&width=500&lines=Game+builder.+Mid-tier+grinder.;{C+%2F+C%2B%2B+%2F+Rust+%2F+Godot+4};Writing+code,+always+learning.)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=3000&pause=1000&color=FF5F00&center=true&vCenter=true&width=500&lines=Software+Engineer.+Systems+Developer.;{C+%2F+C%2B%2B+%2F+Rust+%2F+Godot+4};Building+efficient+and+scalable+software.)
 
 </div>
 
@@ -24,28 +24,30 @@
 ## `> whoami`
 
 ```rust
-struct NecipFG {
-    role:       &'static str,
+struct Developer {
+    name:       &'static str,
     location:   &'static str,
     languages:  Vec<&'static str>,
     engine:     &'static str,
+    focus:      &'static str,
     status:     &'static str,
 }
 
-impl NecipFG {
+impl Developer {
     fn new() -> Self {
-        NecipFG {
-            role:      "Mid-tier dev — student · self-taught · hobbyist · shipping anyway",
+        Developer {
+            name:      "Necip Fazıl Gungor",
             location:  "Turkey 🇹🇷",
-            languages: vec!["C", "C++", "Rust", "Java", "Python", "GDScript"],
+            languages: vec!["C", "C++", "Rust", "C#", "GDScript"],
             engine:    "Godot 4",
-            status:    "open to collabs & game jams",
+            focus:     "Systems Programming & Game Development",
+            status:    "Open to collaborations & software engineering projects",
         }
     }
 }
 ```
 
-Don't have much to say tbh, i am familiar with C Family as i generally use such languages as my daily go-to, i'm especially engaged with Rust these days. Sometimes i use C++/SDL3 to build games, usually Godot, goated btw.
+I am a software engineer and game developer focused on low-level systems programming and high-performance game development. I specialize in C, C++, and Rust for systems engineering, alongside Godot Engine for game creation. I am passionate about writing clean, optimized, and robust code, exploring hardware-software interfaces, and building engaging interactive experiences.
 
 ---
 
@@ -65,6 +67,7 @@ Don't have much to say tbh, i am familiar with C Family as i generally use such 
 
 ### 🛠️ Secondary
 
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-5A5A6A?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-5A5A6A?style=for-the-badge&logo=python&logoColor=white)
 
@@ -86,41 +89,19 @@ Don't have much to say tbh, i am familiar with C Family as i generally use such 
 ### 🏆 [thebig5hackathon](https://github.com/NecipFG/thebig5hackathon)
 > **Type:** Hackathon · TUA Astro
 
-Team submission for **The Big 5** hackathon — TUA Astro contest entry built under pressure and shipped.
+Team submission for the **TUA Astro Hackathon** by **The Big 5** team.
 
 ![HTML](https://img.shields.io/badge/-HTML-FF8C42?style=flat-square&logo=html5&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-### 🔒 ???
-> **Status:** `[ COMING SOON ]`
+### 🎮 [PvZ-x64](https://github.com/NecipFG/PvZ-x64)
+> **Type:** Systems Engineering · Reverse Engineering
 
-Planned for the future. Stay tuned.
+An exploration into 64-bit native architectures, focusing on systems performance and compatibility.
 
-![Status](https://img.shields.io/badge/status-soon-5A5A6A?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔒 ???
-> **Status:** `[ COMING SOON ]`
-
-Planned for the future. Stay tuned.
-
-![Status](https://img.shields.io/badge/status-soon-5A5A6A?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔒 ???
-> **Status:** `[ COMING SOON ]`
-
-Planned for the future. Stay tuned.
-
-![Status](https://img.shields.io/badge/status-soon-5A5A6A?style=flat-square)
+![C](https://img.shields.io/badge/-C-FF5F00?style=flat-square&logo=c&logoColor=white)
 
 </td>
 </tr>
@@ -137,7 +118,6 @@ Planned for the future. Stay tuned.
 
 </div>
 
-<!-- Fallback streak stats via streak-stats.demolab.com (independent service, more reliable) -->
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=NecipFG&theme=dark&background=0a0a0b&ring=FF5F00&fire=FF8C42&currStreakLabel=A8CCD7&sideLabels=A8CCD7&dates=5A5A6A&border=FF5F0033)](https://git.io/streak-stats)
@@ -160,7 +140,7 @@ Planned for the future. Stay tuned.
 <div align="center">
 
 ```
-// still learning. still building. still here.
+// Designing high-performance systems and interactive game experiences.
 ```
 
 ![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=NecipFG.NecipFG&color=FF5F00)
