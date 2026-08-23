@@ -2,13 +2,15 @@
 
 ```
 $ fastfetch
+
        .--.         necip@github
       |o_o |        ─────────────────────────────
       |:_/ |        Name:      Necip Fazıl Gungor
      //   \ \       Location:  Turkey 🇹🇷
     (|     | )      Languages: C · C++ · Rust · C# · GDScript
-   /'\_   _/`\      Tools:     Git · Linux · VS Code · Neovim
-   \___)=(___/      Focus:     Programming & Game Development
+   /'\_   _/`\      Engine:    Godot 4 · GDScript · GLSL
+   \___)=(___/      Tools:     Git · Linux · VS Code · Neovim
+                    Focus:     Systems Programming & Game Development
                     Status:    Open to collaborations & projects
 ```
 
