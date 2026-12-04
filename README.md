@@ -5,8 +5,8 @@ $ fastfetch
       |o_o |        ─────────────────────────────
       |:_/ |        Name:      Necip Fazıl Gungor
      //   \ \       Location:  Turkey 🇹🇷
-    (|     | )      Languages: C · C++ · Rust · C# · GDScript
-   /'\_   _/`\      Tools:     Git · Linux · VS Code · Neovim
+    (|     | )      Languages: C++ · Rust · Python · JS · GDScript
+   /'\_   _/`\      Tools:     Git · Code - OSS
    \___)=(___/      Focus:     Programming & Game Development
                     Status:    Open to collaborations & projects
                    
